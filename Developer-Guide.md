@@ -74,6 +74,7 @@ Ant works by defining build targets. A target is really just a collection of ste
 * `build.docs` - processes the documentation files and places them in the `build` directory
 * `build.all` - executes all of the previous targets (those beginning with `build.`)
 * `changelog.update` - automatically updates the `CHANGELOG` file with change information (admin use only)
+* `lint` - runs lint tools on the source code to find possible errors
 * `release` - prepares an official release by inputting version numbers and copying files to `release` directory (admin use only)
 * `parser.update` - downloads the latest version of the CSS parser and installs it in the `lib` directory
 
