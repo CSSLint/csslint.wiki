@@ -59,12 +59,13 @@ Once these steps are complete, you should be able to execute CSS Lint by using t
 
 The command line utility has several options. You can view the options by running `csslint --help`.
 
-    Usage: csslint-rhino.js [options]* [file|dir]*
+    Usage: csslint [options]* [file|dir]*
             
     Global Options
       --help                 Displays this information.
       --format=<format>      Indicate which format to use for output.      
       --list-rules           Outputs all of the rules available.
+      --quiet                Only output when errors are present.
       --rules=<rule[,rule]+> Indicate which rules to include.
       --version              Outputs the current version number.
 
@@ -95,6 +96,10 @@ This saves the output into the `results.xml` file.
 ### --list-rules
 
 This option outputs each rule that is available including its ID and a short description.
+
+### --quiet
+
+Normally, CSS Lint outputs information about every file that is checked regardless of problems. This option instructs CSS Lint to only output information to the console when errors are present. Otherwise, nothing is output.
 
 ### --rules
 
