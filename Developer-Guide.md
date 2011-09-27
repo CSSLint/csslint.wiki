@@ -4,6 +4,12 @@ This guide is intended for those who wish to:
 * Create their own rules for CSS Lint
 * Customize a build of CSS Lint
 
+In order to work with CSS Lint as a developer, it's recommended that:
+
+* You know JavaScript, since CSS Lint is written in JavaScript.
+* You're comfortable with command-line programs.
+* You understand unit tests and why they're important.
+
 ## Getting the source
 
 CSS Lint is hosted at [GitHub](http://www.github.com) and uses [Git](http://git-scm.com/) for source control. In order to obtain the source code, you must first install Git on your system. Instructions for installing and setting up Git can be found at http://help.github.com/set-up-git-redirect.
@@ -176,9 +182,58 @@ The second object passed to `init()`, the reporter, allows you to publish inform
     
 The line and column number can be accessed from the parser object events, and these help the CSS Lint UI to display the warnings correctly. The last argument, the rule, gives reference information to CSS Lint about the warning so that the UI can display appropriate descriptions of the warnings.
 
+### Rule Unit Tests
+
+Each rule must have a set of unit tests submitted with it to be accepted. The test file is named the same as the source file but lives in `tests/`. For example, if your rule source file is `src/rules/foo.js` then your test file should be `tests/rules/foo.js`. The test file will automatically be built in with all of the other test files when you run `ant`.
+
+For your rule, be sure to test:
+
+1. All instances that should be flagged as warnings.
+1. At least two patterns that should **not** be flagged as warnings.
+
+The basic pattern for a rule unit test file is:
+
+    (function(){
+
+        /*global YUITest, CSSLint*/
+        var Assert = YUITest.Assert;
+
+        YUITest.TestRunner.add(new YUITest.TestCase({
+
+            name: "Your Rule Tests",
+
+            "Sentence describing what should happen": function(){
+                var result = CSSLint.verify("/* CSS String */", { "your-rule": 1 });
+                //asserts
+            }
+        }));
+
+    })();   
+
+The test case name should reflect your rule's name. Then, each test should be named as as sentence describing what is being tested. Inside of the rule, call `CSSLint.verify()` on a sample CSS string and make sure that just your rule is turned on by passing it as an option. Then, do your asserts on the result of the verification to make sure your rule is working. Here's an example:
+
+    "Using 0px should result in one warning": function(){
+        var result = CSSLint.verify("h1 { left: 0px; }", { "zero-units": 1 });
+        Assert.areEqual(1, result.messages.length);
+        Assert.areEqual("warning", result.messages[0].type);
+        Assert.areEqual("Values of 0 shouldn't have units specified.", result.messages[0].message);
+    }
+
+You should always check the number of messages as your first assert. This ensures that there aren't any more or less messages than you're expecting. Assuming there are no syntax errors, only your rule will produce messages. The second step is to ensure the type of message is correct. Almost all rules output warnings, so check that this true for each message. Lastly, test the actual message text to ensure it's delivering the correct message to the user.
+
+When testing the cases where your rule should not produce a message, just check that the number of returned messages is zero. For example:
+
+    "Using 0 should not result in a warning": function(){
+        var result = CSSLint.verify("h1 { left: 0; }", { "zero-units": 1 });
+        Assert.areEqual(0, result.messages.length);
+    }
+
+Provide as many unit tests as possible. Your pull request will never be turned down for having too many tests submitted with it!
+
 ### Rule writing tips
 
 * When looking at a property name, always normalize by transferring to lowercase before comparing. The parser always presents the property in the way it was originally in the code. 
 * The `property` event can fire after a `startrule` event, but also after other events such as `startfontface`. This is because CSS properties are used in many places aside from regular CSS rules. They may be used in font-faces, animation keyframes, etc. Due to this, it's recommended:
   * If you're listening for the `startrule` event, also listen to `startfontface`, `startpage`, `startpagemargin`, and `startkeyframes`.
   * If you're listening for the `endrule` event, also listen to `endfontface`, `endpage`, `endpagemargin`, and `endkeyframes`.
+* Always write unit tests for your rule.
