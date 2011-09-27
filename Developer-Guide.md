@@ -36,7 +36,7 @@ The CSS Lint directory and file structure is as follows:
   * `core` - core CSS Lint functionality including the `CSSLint` object
   * `formatters` - contains files defining the formatters
   * `rules` - contains files defining the CSS Lint rules
-  * `workers` - contains files for the CSS Lint Web Worker
+  * `worker` - contains files for the CSS Lint Web Worker
 * `tests` - the main unit test folder
   * `core` - tests for core CSS Lint functionality including the `CSSLint` object
   * `formatters` - tests for the formatters
