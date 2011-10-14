@@ -10,6 +10,10 @@ Not sure why a rule is important? This guide talks about each of the CSS Lint ru
 
 All about the command line interface for CSS Lint. If you'd rather use a CLI program to verify your CSS instead of using the web site, then this guide is your best friend.
 
+## [[IDE Integration]]
+
+You can integrate CSS Lint into your favorite IDE to make checking your CSS code quality easy. In fact, some IDEs already have CSS Lint built in.
+
 ## [[Developer Guide]]
 
 The developer guide contains information for CSS Lint developers. If you want to contribute to the project, or even just tinker on your own, this guide explains how to get the source and work with it.
