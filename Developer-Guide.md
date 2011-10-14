@@ -77,6 +77,7 @@ Ant works by defining build targets. A target is really just a collection of ste
 * `lint` - runs lint tools on the source code to find possible errors
 * `release` - prepares an official release by inputting version numbers and copying files to `release` directory (admin use only)
 * `parser.update` - downloads the latest version of the CSS parser and installs it in the `lib` directory
+* `test` - runs all unit tests on the command line
 
 In order to run a particular target, go into the `csslint` directory and use the following command:
 
@@ -116,7 +117,10 @@ Whenever you make changes to the CSS Lint source files, you'll need to run the `
 
 Most parts of CSS Lint have unit tests associated with them. Unit tests are written using [YUI Test](http://yuilibrary.com/projects/yuitest/) and are required when making contributions to formatters, rules, or the core library.
 
-When you first get the source code, you need to run `ant` once initially to generate all of the code and the tests. Once you've done that, locate the `testrunner.htm` file in the `tests` directory. Load this into any web browser and click the "Run Tests" button. This executes all tests and prints out the results. 
+When you first get the source code, you need to run `ant` once initially to generate all of the code and the tests. Once you've done that, there are two ways to run the unit tests:
+
+1. **Browser:** Locate the `testrunner.htm` file in the `tests` directory. Load this into any web browser and click the "Run Tests" button. This executes all tests and prints out the results. 
+1. **Command Line:** Run `ant test` from the command line to run all tests.
 
 ## Working with rules
 
