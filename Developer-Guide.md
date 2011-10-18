@@ -239,6 +239,6 @@ Provide as many unit tests as possible. Your pull request will never be turned d
 
 * When looking at a property name, always normalize by transferring to lowercase before comparing. The parser always presents the property in the way it was originally in the code. 
 * The `property` event can fire after a `startrule` event, but also after other events such as `startfontface`. This is because CSS properties are used in many places aside from regular CSS rules. They may be used in font-faces, animation keyframes, etc. Due to this, it's recommended:
-  * If you're listening for the `startrule` event, also listen to `startfontface`, `startpage`, `startpagemargin`, and `startkeyframes`.
-  * If you're listening for the `endrule` event, also listen to `endfontface`, `endpage`, `endpagemargin`, and `endkeyframes`.
+  * If you're listening for the `startrule` event, also listen to `startfontface`, `startpage`, `startpagemargin`, and `startkeyframerule`.
+  * If you're listening for the `endrule` event, also listen to `endfontface`, `endpage`, `endpagemargin`, and `endkeyframerule`.
 * Always write unit tests for your rule.
