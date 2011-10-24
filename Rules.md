@@ -17,6 +17,7 @@ The following rules point out potential errors in your CSS.
 The following rules flag for compatibility problems across browsers and browser settings.
 
 * [[Disallow adjoining classes]]
+* [[Disallow box-sizing]]
 * [[Require compatible vendor prefixes]]
 * [[Require all gradient definitions]]
 * [[Disallow negative text-indent]]
