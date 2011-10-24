@@ -62,12 +62,13 @@ The command line utility has several options. You can view the options by runnin
     Usage: csslint [options]* [file|dir]*
             
     Global Options
-      --help                 Displays this information.
-      --format=<format>      Indicate which format to use for output.      
-      --list-rules           Outputs all of the rules available.
-      --quiet                Only output when errors are present.
-      --rules=<rule[,rule]+> Indicate which rules to include.
-      --version              Outputs the current version number.
+      --help                    Displays this information.
+      --format=<format>         Indicate which format to use for output.      
+      --list-rules              Outputs all of the rules available.
+      --quiet                   Only output when errors are present.
+      --errors=<rule[,rule]+>   Indicate which rules to include as errors.
+      --warnings=<rule[,rule]+> Indicate which rules to include as errors.",
+      --version                 Outputs the current version number.
 
 ### --help
 
@@ -101,15 +102,27 @@ This option outputs each rule that is available including its ID and a short des
 
 Normally, CSS Lint outputs information about every file that is checked regardless of problems. This option instructs CSS Lint to only output information to the console when errors are present. Otherwise, nothing is output.
 
-### --rules
+### --errors
 
-This option allows you to specify which rules to run. The rules are represented as a comma-delimited list of rule IDs, such as:
+This option allows you to specify which rules to run as errors, resulting in a non-zero exit code. The rules are represented as a comma-delimited list of rule IDs, such as:
 
-    csslint --rules=box-model,ids test.css
+    csslint --errors=box-model,ids test.css
     
 This command runs the `box-model` and `id` rules on the file `test.css`. The rule IDs are found in the rules documentation. You can specify as many rules as you like using this option.
 
-When this option is omitted, all rules are executed.
+When both `--warnings` and `--errors` are omitted, all rules are executed.
+
+
+### --warnings
+
+This option allows you to specify which rules to run as warnings. The rules are represented as a comma-delimited list of rule IDs, such as:
+
+    csslint --warnings=box-model,ids test.css
+    
+This command runs the `box-model` and `id` rules on the file `test.css`. The rule IDs are found in the rules documentation. You can specify as many rules as you like using this option.
+
+When both `--warnings` and `--errors` are omitted, all rules are executed.
+
 
 ### --version
 
