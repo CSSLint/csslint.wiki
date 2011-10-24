@@ -43,6 +43,12 @@ These rules help to ensure your code is readable and maintainable by others.
 * [[Disallow IDs in selectors]]
 * [[Disallow !important]]
 
+## Accessibility
+
+These rules are designed to pick out possible accessibility issues.
+
+* [[Disallow outline:none]]
+
 ## OOCSS
 
 These rules are based on the principles of OOCSS.
