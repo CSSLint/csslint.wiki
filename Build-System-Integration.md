@@ -9,15 +9,16 @@ It's easy to include CSS Lint as part of your [Ant](http://ant.apache.org) build
 If you're using Rhino as your JavaScript engine, then make sure to download the Rhino version of CSS Lint from [Git](https://github.com/stubbornella/csslint/tree/master/release). Then, place the following target in your `build.xml` file:
 
     <target name="csslint">       
-        <apply executable="java" parallel="false" failonerror="true">
-            <fileset dir="${src.dir}" includes="**/*.css" />
+        <fileset dir="${src.dir}" includes="**/*.css" id="cssfiles.raw"/>
+        <pathconvert pathsep=" " property="cssfiles.clean" refid="cssfiles.raw" />
+        <exec executable="java" failonerror="true">
             <arg line="-jar"/>
             <arg path="${lib.dir}/js.jar"/>
-            <arg path="${lib.dir}/csslint-rhino.js" />
-            <srcfile/>
+            <arg path="${lib.dir}/csslint-rhino.js" />      
+
             <!-- your customized arguments go here -->
-            <arg line="--warnings=box-model,floats --errors=ids,important"/>
-        </apply>              
+            <arg line="${cssfiles.clean} --warnings=box-model,floats --errors=ids,important"/>
+        </exec>        
     </target>
 
 This target assumpts that `src.dir` is the location of your CSS files and that `lib.dir` is the location of both the Rhino JAR file (`js.jar`) as well as the `csslint-rhino.js` file.
@@ -27,12 +28,13 @@ This target assumpts that `src.dir` is the location of your CSS files and that `
 If you're using the Node.js version of CSS Lint, then ensure you've installed the latest version using [npm](http://npmjs.org). Once installed, you can use the following Ant target:
 
     <target name="csslint">       
-        <apply executable="csslint" parallel="false" failonerror="true">
-            <fileset dir="${src.dir}" includes="**/*.css" />
-            <srcfile/>
+        <fileset dir="${src.dir}" includes="**/*.css" id="cssfiles.raw"/>
+        <pathconvert pathsep=" " property="cssfiles.clean" refid="cssfiles.raw" />
+        <exec executable="csslint" failonerror="true"> 
+
             <!-- your customized arguments go here -->
-            <arg line="--warnings=box-model,floats --errors=ids,important"/>
-        </apply>              
+            <arg line="${cssfiles.clean} --warnings=box-model,floats --errors=ids,important"/>
+        </exec>        
     </target>
 
 ### Usage
@@ -40,7 +42,6 @@ If you're using the Node.js version of CSS Lint, then ensure you've installed th
 Once you've created the target name, you can run from the command line via:
 
     ant csslint
-
 
 ## Maven
 
