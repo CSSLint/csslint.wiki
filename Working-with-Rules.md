@@ -27,7 +27,7 @@ Each rule is represented by a single object with several properties and one meth
 
 The one method is `init()`, which sets up the rule. This method is passed in two arguments, a CSS parser and a reporter object. The CSS parser is an instance of `parserlib.css.Parser`, which is part of the ParserLib open source library (http://github.com/nzakas/parser-lib/). The parser is event-driven, so you can add listeners for certain events as the CSS is being parsed. This allows you to inspect pieces of the CSS as they occur in the code. Refer to the [ParserLib documentation](https://github.com/nzakas/parser-lib/blob/master/docs/css.md) for more information on the parser API and the various events that are available.
 
-Quite simply, the
+Quite simply, the basic pattern to follow is:
 
     parser.addListener("property", function(event){
     
@@ -55,11 +55,13 @@ Quite simply, the
     
 There are a few things to note about this event handler. First, it listens for the "property" event, which fires for each property-value pair inside of a CSS rule. The `event` object contains a `property` property that contains an object with the name of the property in the raw form along with its line and column location. There is also a `value` object that contains the value for the property. Every `event` object for every event also has a `line` and `col` property that gives you basic location information, typically the location of the first part of the pattern that fired the event.
 
-The second object passed to `init()`, the reporter, allows you to publish information to the CSS Lint results. The main method you'll use is `warn()`, which publishes a warning. This method accepts four arguments: a message to display, a line number, a column number, and the rule object itself. For example:
+The second object passed to `init()`, the reporter, allows you to publish information to the CSS Lint results. The main method you'll use is `report()`, which publishes a warning or error (depending on the configuration being used). This method accepts four arguments: a message to display, a line number, a column number, and the rule object itself. For example:
 
-    reporter.warn("This is unexpected!", 1, 1, rule);
+    reporter.report("This is unexpected!", 1, 1, rule);
     
 The line and column number can be accessed from the parser object events, and these help the CSS Lint UI to display the warnings correctly. The last argument, the rule, gives reference information to CSS Lint about the warning so that the UI can display appropriate descriptions of the warnings.
+
+**Important**: Even though the reporter object has `error()` and `warn()` methods, these should not be used. Only use `report()` in your rules.
 
 ## Rule Unit Tests
 
@@ -109,6 +111,10 @@ When testing the cases where your rule should not produce a message, just check 
 
 Provide as many unit tests as possible. Your pull request will never be turned down for having too many tests submitted with it!
 
+### General Rule Tests
+
+CSS Lint includes some general rule tests that are run on all rules in the system to prevent common errors. Your rule must pass these tests in order to be accepted. These tests are run automatically when unit tests are run both on the command line and in the browser.
+
 ## Rule writing tips
 
 * When looking at a property name, always normalize by transferring to lowercase before comparing. The parser always presents the property in the way it was originally in the code. 
@@ -116,3 +122,13 @@ Provide as many unit tests as possible. Your pull request will never be turned d
   * If you're listening for the `startrule` event, also listen to `startfontface`, `startpage`, `startpagemargin`, and `startkeyframerule`.
   * If you're listening for the `endrule` event, also listen to `endfontface`, `endpage`, `endpagemargin`, and `endkeyframerule`.
 * Always write unit tests for your rule.
+
+## Submitting Your Rule
+
+Once you've written a rule, you can decide whether the rule is generic enough to be included in CSS Lint or if it's specific to your own use case. If you decide to submit your rule via a pull request, there are some things to keep in mind:
+
+1. Rules must be accompanied by unit tests.
+1. Rules must work both in the browser and with the CLIs. We can't accept any rules that don't work in all environments.
+1. In your pull request include:
+  1. The use case for the rule - what is it trying to prevent or flag?
+  1. Which browsers are affected.
