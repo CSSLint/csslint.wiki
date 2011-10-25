@@ -31,7 +31,7 @@ a:focus {
 
 Rule ID: `outline-none`
 
-This rule is aimed at ensuring keyboard-only users have a visual indicator of focus. As such, the rule warns when it finds.
+This rule is aimed at ensuring keyboard-only users have a visual indicator of focus. As such, the rule warns when it finds:
 
 1. `outline: none` or `outline: 0` in any rule whose selectors doesn't contain `:focus`
 1. `outline: none` or `outline: 0` in any rule whose selectors contains `:focus` and the rule doesn't contain any other properties
