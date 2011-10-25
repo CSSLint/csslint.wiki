@@ -63,3 +63,8 @@ CSS Lint is included as part of the [wro4j](http://code.google.com/p/wro4j/wiki/
     </plugins>
 
 Read more about [wro4j-maven-plugin](http://code.google.com/p/wro4j/wiki/MavenPlugin).
+
+## Jenkins
+
+Although the [Violations Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Violations) doesn't natively support CSS Lint, you can run CSS Lint and have it output Checkstyle XML results that can be consumed by the plugin.
+
