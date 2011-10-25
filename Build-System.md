@@ -29,7 +29,7 @@ Ant works by defining build targets. A target is really just a collection of ste
 * `lint` - runs lint tools on the source code to find possible errors
 * `release` - prepares an official release by inputting version numbers and copying files to `release` directory (admin use only)
 * `parser.update` - downloads the latest version of the CSS parser and installs it in the `lib` directory
-* `test` - runs all unit tests on the command line
+* `test` - builds everything, runs lint tools on the source code, and runs all unit tests on the command line
 
 In order to run a particular target, go into the `csslint` directory and use the following command:
 
@@ -62,5 +62,4 @@ The property `csslint.version` is defined at the top of the file. This version n
 Whenever you make changes to the CSS Lint source files, you'll need to run the `build.all` target to regenerate the combined source files. The workflow is:
 
 1. Make changes
-1. Run `ant`
-1. Verify changes and run tests
+1. Run `ant test` to build and run tests on the command line
