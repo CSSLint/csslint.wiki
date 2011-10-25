@@ -45,21 +45,21 @@ Once you've created the target name, you can run from the command line via:
 
 ## Maven
 
-It is easy to include CSS Lint as part of your build system using maven. There is a maven plugin available which is easy to configure:
+CSS Lint is included as part of the [wro4j](http://code.google.com/p/wro4j/wiki/MavenPlugin) Maven plugin. You can define a Maven goal for CSS Lint using the following:
 
     <plugins>
-      <plugin>
-        <groupId>ro.isdc.wro4j</groupId>
-        <artifactId>wro4j-maven-plugin</artifactId>
-        <version>1.4.1</version>
-        <executions>
-          <execution>
-            <goals>
-              <goal>csslint</goal>
-            </goals>
-          </execution>
-        </executions>
-      </plugin>
+        <plugin>
+            <groupId>ro.isdc.wro4j</groupId>
+            <artifactId>wro4j-maven-plugin</artifactId>
+            <version>1.4.1</version>
+            <executions>
+                <execution>
+                    <goals>
+                        <goal>csslint</goal>
+                    </goals>
+                </execution>
+            </executions>
+        </plugin>
     </plugins>
 
 Read more about [wro4j-maven-plugin](http://code.google.com/p/wro4j/wiki/MavenPlugin).
