@@ -40,3 +40,25 @@ If you're using the Node.js version of CSS Lint, then ensure you've installed th
 Once you've created the target name, you can run from the command line via:
 
     ant csslint
+
+
+## Using Maven
+
+It is easy to include CSS Lint as part of your build system using maven. There is a maven plugin available which is easy to configure:
+
+    <plugins>
+      <plugin>
+        <groupId>ro.isdc.wro4j</groupId>
+        <artifactId>wro4j-maven-plugin</artifactId>
+        <version>1.4.1</version>
+        <executions>
+          <execution>
+            <goals>
+              <goal>csslint</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+
+Read more about [wro4j-maven-plugin](http://code.google.com/p/wro4j/wiki/MavenPlugin).
