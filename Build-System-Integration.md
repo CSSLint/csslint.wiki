@@ -42,7 +42,7 @@ Once you've created the target name, you can run from the command line via:
     ant csslint
 
 
-## Using Maven
+## Maven
 
 It is easy to include CSS Lint as part of your build system using maven. There is a maven plugin available which is easy to configure:
 
