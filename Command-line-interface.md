@@ -82,7 +82,7 @@ This options specifies the output format for the console. There are several form
 * `compact` - a more condensed output where each warning takes only one line of output
 * `lint-xml` - an XML format that can be consumed by other utilities
 * `csslint-xml` - same as `lint-xml` except the document element is `<csslint>`
-* `checkstyle-xml` - a format appropriate for consumption by [Checkstyle]:[http://checkstyle.sourceforge.net/]
+* `checkstyle-xml` - a format appropriate for consumption by [Checkstyle](http://checkstyle.sourceforge.net/)
 
 For example:
 
