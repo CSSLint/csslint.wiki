@@ -64,7 +64,74 @@ CSS Lint is included as part of the [wro4j](http://code.google.com/p/wro4j/wiki/
 
 Read more about [wro4j-maven-plugin](http://code.google.com/p/wro4j/wiki/MavenPlugin).
 
+## Gradle
+It's also easy to use CSS Lint as part of your [Gradle](http://www.gradle.org) build system. 
+
+### Using Rhino
+If you're using Rhino as your JavaScript engine, then make sure to download the Rhino version of CSS Lint from Git. Then, place the following target in your build.xml file:
+
+    configurations {
+        // Add Rhino to your existing configurations
+        rhino
+    }
+    
+    dependencies {
+        // Fetches the given version of Rhino if you don't have it already
+        rhino 'org.mozilla:rhino:1.7R3'
+    }
+    
+    task csslint(dependsOn: 'init', description: 'Runs CSS Lint via Rhino') {
+        def input = fileTree(dir: "${srcDir}/css", include: "**/*.css")
+        def output = file("${buildDir}/csslint.xml")
+        
+        // Your customized options go here
+        def csslintRules = ['adjoining-classes', 'box-model', 'floats']
+        def cmdLineOptions = ["--rules=${csslintRules.join(',')}", "--format=lint-xml"]
+        doLast {
+            ant.java(jar: configurations.rhino.asPath, fork: true, output: output) {
+                arg(value: "${libDir}/csslint-rhino.js")
+                cmdLineOptions.each {
+                    arg(value: it)
+                }
+                input.files.each {
+                    arg(value: it.canonicalPath)
+                }
+            }
+        }
+    }
+
+This task assumes that
+
+ - `srcDir` is the source directory having a css directory containing you're CSS files
+ - `libDir` is the location of the csslint-rhino.js file
+ - `buildDir` is the directory where you want output to go
+
+### Using Node.js
+If you're using the Node.js version of CSS Lint, then ensure you've installed the latest version using [npm](http://npmjs.org). Once installed, you can use the following Ant target:
+
+    task csslint(type: Exec, dependsOn: 'init', description: 'Runs CSS Lint via node.js') {
+        // Your customized options go here
+        def cmdLineOptions = ["--rules=box-model,floats", "--format=lint-xml"]
+        def cssDir = "${srcDir}/css"
+        
+        commandLine = ["csslint"] + cmdLineOptions + [cssDir]
+        standardOutput = new BufferedOutputStream(new FileOutputStream(file("${buildDir}/csslint.xml")))
+    }
+
+This task assumes that:
+
+ - `srcDir` is the source directory having a css directory containing you're CSS files
+ - `buildDir` is the directory where you want output to go
+
+### Usage
+Once you've created the target name, you can run from the command line via:
+
+    gradle csslint
+
 ## Jenkins
 
-Although the [Violations Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Violations) doesn't natively support CSS Lint, you can run CSS Lint and have it output Checkstyle XML results that can be consumed by the plugin.
+The latest versions of the [Violations Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Violations) allow you to report output using: 
+
+ - CSS Lint output `--format=lint-xml` and csslint violations configuration
+ - OR CSS Lint output `--format=checkstyle-xml` and checkstyle violations configuration
 
