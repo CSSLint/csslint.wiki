@@ -10,11 +10,11 @@ The box model is one of the most frequently misunderstood parts of CSS. "Box mod
 
 A new developer might assume that the width of an element with the `mybox` class would be 100 pixels. In fact, the width is 112 pixels because `width` refers to the content box and padding and borders are added on top of that. Frequently when developers include this combination of properties, it is an error because they are expecting different behavior.
 
-You can force most browsers to obey `width` and `height` as the full size of an element by using the `box-sizing` property and setting it to `content-box`, as in this example:
+You can force most browsers to obey `width` and `height` as the full size of an element by using the `box-sizing` property and setting it to `border-box`, as in this example:
 
 ```css
 .mybox {
-    box-sizing: content-box;
+    box-sizing: border-box;
     border: 1px solid black;
     padding: 5px;
     width: 100px;
