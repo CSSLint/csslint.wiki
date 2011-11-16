@@ -22,6 +22,7 @@ The following rules flag for compatibility problems across browsers and browser 
 * [[Require all gradient definitions]]
 * [[Disallow negative text-indent]]
 * [[Require standard property with vendor prefix]]
+* [[Require fallback colors]] (new in v0.9.0)
 
 ## Performance
 
@@ -34,6 +35,7 @@ The following rules are aimed at improving CSS performance, including runtime pe
 * [[Disallow units for zero values]]
 * [[Disallow overqualified elements]]
 * [[Require shorthand properties]]
+* [[Disallow duplicate background images]] (new in v0.9.0)
 
 ## Maintainability & Duplication
 
