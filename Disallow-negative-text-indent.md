@@ -3,7 +3,7 @@ Negative text indents are typically used to hide text off-screen for accessibili
 The technique usually involves a very large negative number such as `-999px` or `-9999px`, such as:
 
 ```css
-.box {
+.mybox {
     background: url(bg.png) no-repeat;
     text-indent: -9999px;
 }
@@ -14,7 +14,7 @@ The intent of this technique is to allow the background image to show through fo
 Negative text indents are also problematic when used in a right-to-left language page, as the effect may cause a long horizontal scrollbar to appear. This problem can be fixed by adding `direction: ltr` to the rule, such as:
 
 ```css
-.box {
+.mybox {
     background: url(bg.png) no-repeat;
     direction: ltr;
     text-indent: -9999px;
