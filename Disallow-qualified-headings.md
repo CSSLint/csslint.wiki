@@ -9,3 +9,8 @@ Heading elements (`h1`-`h6`) should be defined as top-level styles and not scope
 Heading elements should have a consistent appearance across a site.
 
 Rule ID: `qualified-headings`
+
+
+## Further Reading
+
+* [Object-Oriented CSS](http://www.slideshare.net/stubbornella/object-oriented-css)
