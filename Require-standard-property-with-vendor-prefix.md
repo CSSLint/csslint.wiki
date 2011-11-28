@@ -3,7 +3,7 @@ Vendor-prefixed properties are created by browser vendors to experiment with new
 When using vendor-prefixed properties such as `-moz-border-radius`, you should also include the standard property for future-compatibility. The standard property should come after the vendor-prefixed one to ensure the standard property is used by the browser, such as:
 
 ```css
-.foo {
+.mybox {
     -moz-border-radius: 5px;
     border-radius: 5px;
 }
