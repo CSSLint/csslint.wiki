@@ -13,7 +13,7 @@ Putting the standard property after the vendor-prefixed property is the best way
 
 ## Rule Details
 
-Rule ID: `vendor-prefix1
+Rule ID: `vendor-prefix`
 
 This rule is aimed at ensuring standard properties are included whenever vendor-prefixed properties are used. As such, the rule warns when it finds:
 
