@@ -72,12 +72,12 @@ The following patterns are considered warnings:
 
 ```css
 /* Missing -moz, -ms, and -o */
-div.box {
+.mybox {
     -webkit-transform: translate(50px, 100px);
 }
 
 /* Missing -webkit */
-div.box {
+.mybox {
     -moz-border-radius: 5px;
 }
 ```
