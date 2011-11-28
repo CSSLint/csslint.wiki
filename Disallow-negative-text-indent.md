@@ -27,7 +27,7 @@ There are mixed opinions about whether or not negative text indents affect a pag
     
 Rule ID: `text-indent`
 
-This rule is intended to find problematic uses of `text-indent` in CSS code. It warns when a `text-indent` value of `-99` or smaller (i.e., `-100`, `-999`, etc.) is used without the use of `direction: ltr`. The units being used don't matter, so `px`, `em`, etc. are all treated as the same.
+This rule is intended to find problematic uses of `text-indent` in CSS code. It warns when a `text-indent` value of `-99` or similar (i.e., `-100`, `-999`, etc.) is used without the use of `direction: ltr`. The units being used don't matter, so `px`, `em`, etc. are all treated as the same.
 
 The following patterns are considered warnings:
 
