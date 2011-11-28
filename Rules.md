@@ -57,4 +57,4 @@ These rules are designed to pick out possible accessibility issues.
 These rules are based on the principles of OOCSS.
 
 * [[Disallow qualified headings]]
-* [[Heading should only be defined once]]
+* [[Headings should only be defined once]]
