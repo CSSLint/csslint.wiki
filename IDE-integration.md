@@ -12,3 +12,7 @@ Cloud9 IDE has CSS Lint support built-in by default. Read the announcement here:
 ## ShiftEdit
 
 ShiftEdit has CSS Lint support built-in by default. Read the announcement here: http://shiftedit.net/blog/code-folding-edit-in-new-tab-css-lint
+
+## Visual Studio
+
+The Visual Studio extension CSSCop brings CSS Lint support directly into the IDE. Can be downloaded here: http://visualstudiogallery.msdn.microsoft.com/a921b98e-9430-4be2-bf53-1169e12bdb50
