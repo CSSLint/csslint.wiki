@@ -9,17 +9,19 @@ It's easy to include CSS Lint as part of your [Ant](http://ant.apache.org) build
 If you're using Rhino as your JavaScript engine, then make sure to download the Rhino version of CSS Lint from [Git](https://github.com/stubbornella/csslint/tree/master/release). Then, place the following target in your `build.xml` file:
 
     <target name="csslint">       
-        <fileset dir="${src.dir}" includes="**/*.css" id="cssfiles.raw"/>
-        <pathconvert pathsep=" " property="cssfiles.clean" refid="cssfiles.raw" />
-        <exec executable="java" failonerror="true">
+        <apply executable="java" failonerror="true" parallel="true">
+            <fileset dir="${src.dir}" includes="**/*.css" />
             <arg line="-jar"/>
             <arg path="${lib.dir}/js.jar"/>
             <arg path="${lib.dir}/csslint-rhino.js" />      
 
             <!-- your customized arguments go here -->
             <arg line="${cssfiles.clean} --warnings=box-model,floats --errors=ids,important"/>
-        </exec>        
+
+            <srcfile/>
+        </apply>
     </target>
+
 
 This target assumpts that `src.dir` is the location of your CSS files and that `lib.dir` is the location of both the Rhino JAR file (`js.jar`) as well as the `csslint-rhino.js` file.
 
@@ -28,13 +30,14 @@ This target assumpts that `src.dir` is the location of your CSS files and that `
 If you're using the Node.js version of CSS Lint, then ensure you've installed the latest version using [npm](http://npmjs.org). Once installed, you can use the following Ant target:
 
     <target name="csslint">       
-        <fileset dir="${src.dir}" includes="**/*.css" id="cssfiles.raw"/>
-        <pathconvert pathsep=" " property="cssfiles.clean" refid="cssfiles.raw" />
-        <exec executable="csslint" failonerror="true"> 
+        <apply executable="csslint" failonerror="true" parallel="true">
+            <fileset dir="${src.dir}" includes="**/*.css" />
 
             <!-- your customized arguments go here -->
             <arg line="${cssfiles.clean} --warnings=box-model,floats --errors=ids,important"/>
-        </exec>        
+
+            <srcfile/>
+        </apply>
     </target>
 
 ### Usage
