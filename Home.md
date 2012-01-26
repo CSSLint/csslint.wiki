@@ -1,6 +1,6 @@
 ## [[About]]
 
-Learn more about CSS Lint, it's origins, and what the heck it is.
+Learn more about CSS Lint, its origins, and what the heck it is.
 
 ## [[Rules]]
 
