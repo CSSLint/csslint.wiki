@@ -32,7 +32,7 @@ The following rules are aimed at improving CSS performance, including runtime pe
 * [[Disallow @import]]
 * [[Disallow selectors that look like regular expressions]]
 * [[Disallow universal selector]]
-* [[Disallow unqualified attribute selectors]] (coming in v0.9.5)
+* [[Disallow unqualified attribute selectors]] (new in v0.9.5)
 * [[Disallow units for zero values]]
 * [[Disallow overqualified elements]]
 * [[Require shorthand properties]]
