@@ -1,4 +1,4 @@
-Unqualified attribute selectors, such as `[type=text], match all elements first and then check their attributes. This means unqualified attribute selectors have the same performance characteristics as the universal selector (`*`). Similar to the universal selector, unqualified attribute selectors cause performance issues when used as the key part (far-right) of a selector. For example, this type of rule should be avoided:
+Unqualified attribute selectors, such as `[type=text]`, match all elements first and then check their attributes. This means unqualified attribute selectors have the same performance characteristics as the universal selector (`*`). Similar to the universal selector, unqualified attribute selectors cause performance issues when used as the key part (far-right) of a selector. For example, this type of rule should be avoided:
 
 ```css
 .mybox [type=text] {
