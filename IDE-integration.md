@@ -16,3 +16,9 @@ ShiftEdit has CSS Lint support built-in by default. Read the announcement here: 
 ## Visual Studio
 
 The Visual Studio extension CSSCop brings CSS Lint support directly into the IDE. Can be downloaded here: http://visualstudiogallery.msdn.microsoft.com/a921b98e-9430-4be2-bf53-1169e12bdb50
+
+## Emacs
+
+A couple of implementations for using CSS Lint with [Emacs](http://www.gnu.org/software/emacs)' flymake-mode exists:
+* http://marmalade-repo.org/packages/flymake-csslint
+* http://marmalade-repo.org/packages/flymake-css
