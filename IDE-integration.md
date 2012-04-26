@@ -5,6 +5,10 @@ While the CSS Lint project does not include IDE support by default, several grou
 * Bundle by JC Fant: https://github.com/jcfant/csslint.tmbundle
 * Bundle by Anthony Mann: https://github.com/MrNibbles/CSSLint.tmbundle
 
+## Sublime Text 2
+
+* SublimeLinter by Germán M. Bravo: https://github.com/Kronuz/SublimeLinter
+
 ## Cloud9 IDE
 
 Cloud9 IDE has CSS Lint support built-in by default. Read the announcement here: http://cloud9ide.posterous.com/recent-improvements-to-cloud9
