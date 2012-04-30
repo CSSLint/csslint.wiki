@@ -20,7 +20,7 @@ The following patterns are considered warnings:
     font-weight: normal;
 }
 
-/* qualified heading
+/* qualified heading */
 .item:hover h3 {
     font-weight: bold;
 }
