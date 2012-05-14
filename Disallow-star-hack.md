@@ -33,4 +33,3 @@ The following patterns are considered warnings:
 
 * [Star Hack](http://en.wikipedia.org/wiki/CSS_filter#Star_hack)
 * [Avoiding CSS Hacks for Internet Explorer](http://24ways.org/2005/avoiding-css-hacks-for-internet-explorer)
-* [Understanding the Box Model](http://simonwillison.net/2003/May/26/theBoxModel/)
