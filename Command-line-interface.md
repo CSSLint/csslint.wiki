@@ -67,7 +67,7 @@ The command line utility has several options. You can view the options by runnin
       --list-rules              Outputs all of the rules available.
       --quiet                   Only output when errors are present.
       --errors=<rule[,rule]+>   Indicate which rules to include as errors.
-      --warnings=<rule[,rule]+> Indicate which rules to include as errors.",
+      --warnings=<rule[,rule]+> Indicate which rules to include as warnings.
       --version                 Outputs the current version number.
 
 ### --help
