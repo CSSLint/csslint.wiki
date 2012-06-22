@@ -138,3 +138,6 @@ The latest versions of the [Violations Plugin](https://wiki.jenkins-ci.org/displ
  - CSS Lint output `--format=lint-xml` and csslint violations configuration
  - OR CSS Lint output `--format=checkstyle-xml` and checkstyle violations configuration
 
+## Rake
+
+If you're using Ruby on Rails and Rake as your build system, you can use the [Ruby Package](https://github.com/appfolio/ruby_css_lint) for easier integration.
