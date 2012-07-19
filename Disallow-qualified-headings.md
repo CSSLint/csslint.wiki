@@ -10,7 +10,7 @@ Heading elements (`h1`-`h6`) should be defined as top-level styles and not scope
 
 Rule ID: `qualified-headings`
 
-This rule is aimed at finding qualified heading rules, and as such warns when any rule contains a selector where the heading element isn't last.
+This rule is aimed at finding qualified heading rules, and as such warns when any rule contains a selector where the heading element is last.
 
 The following patterns are considered warnings:
 
