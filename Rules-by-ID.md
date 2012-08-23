@@ -21,12 +21,12 @@ Rules in alpha order by ID.
 * [[outline-none|Disallow outline:none]]
 * [[overqualified-elements|Disallow overqualified elements]]
 * [[qualified-headings|Disallow qualified headings]]
-* regex-selectors
+* [[regex-selectors|Disallow selectors that look like regular expressions]]
 * rules-count
-* shorthand
-* text-indent
+* [[shorthand|Require shorthand properties]]
+* [[text-indent|Disallow negative text indent]]
 * unique-headings
-* universal-selector
-* unqualified-attributes
-* vendor-prefix
-* zero-units
+* [[universal-selector|Disallow universal selector]]
+* [[unqualified-attributes|Disallow unqualified attribute selectors]]
+* [[vendor-prefix|Require standard property with vendor prefix]]
+* [[zero-units|Disallow units for zero values]]
