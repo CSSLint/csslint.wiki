@@ -24,6 +24,7 @@ Rules in alpha order by ID.
 * [[regex-selectors|Disallow selectors that look like regular expressions]]
 * rules-count
 * [[shorthand|Require shorthand properties]]
+*[[star-property-hack|Disallow star hack]]
 * [[text-indent|Disallow negative text indent]]
 * unique-headings
 * [[universal-selector|Disallow universal selector]]
