@@ -1,4 +1,4 @@
-Rules listed in alpha order by ID.
+Rules in alpha order by ID.
 
 * [[adjoining-classes|Disallow adjoining classes]]
 * [[box-model|Beware of box model size]]
@@ -11,8 +11,8 @@ Rules listed in alpha order by ID.
 * errors
 * [[fallback-colors|Require fallback colors]]
 * [[floats|Disallow too many floats]]
-* font-faces
-* font-sizes
+* [[font-faces|Don't use too many web fonts]]
+* [[font-sizes|Don't use too many font size declarations]]
 * gradients
 * ids
 * import
