@@ -141,3 +141,7 @@ The latest versions of the [Violations Plugin](https://wiki.jenkins-ci.org/displ
 ## Rake
 
 If you're using Ruby on Rails and Rake as your build system, you can use the [Ruby Package](https://github.com/appfolio/ruby_css_lint) for easier integration.
+
+## Grunt
+
+If you're using Grunt as your build system, you can use the [Grunt CSS](https://github.com/jzaefferer/grunt-css) task for easier integration.
