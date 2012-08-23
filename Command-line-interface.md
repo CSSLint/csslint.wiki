@@ -127,3 +127,16 @@ When both `--warnings` and `--errors` are omitted, all rules are executed.
 ### --version
 
 This option outputs the version of CSS Lint that is being used.
+
+## Configuration Files (coming in v0.9.9)
+
+You can also specify any of the command line configuration options in a `.csslintrc` file. The CSS Lint CLI always checks the current working directory to see if there is a `.csslintrc` file present. If so, options are first read from the file and then read from the command line, so the command line arguments will override anything that's in the file.
+
+The arguments in the file can be specified either on one line, as when using the CLI, or each on their own line. For example:
+
+```
+--errors=important
+--warnings=import
+```
+
+If no `.csslintrc` file is present in the current working directory, then  only the command line arguments are used.
