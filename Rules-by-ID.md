@@ -1,9 +1,9 @@
 Rules listed in alpha order by ID.
 
-* adjoining-classes
+* [[adjoining-classes|Disallow adjoining classes]]
 * [[box-model|Beware of box model size]]
 * [[box-sizing|Disallow box sizing]]
-* compatible-vendor-prefixes
+* [[compatible-vendor-prefixes|Require compatible vendor prefixes]]
 * [[empty-rules|Disallow empty rules]]
 * display-property-grouping
 * duplicate-background-images
