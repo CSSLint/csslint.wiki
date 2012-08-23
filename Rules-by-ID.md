@@ -6,11 +6,11 @@ Rules listed in alpha order by ID.
 * [[compatible-vendor-prefixes|Require compatible vendor prefixes]]
 * [[empty-rules|Disallow empty rules]]
 * display-property-grouping
-* duplicate-background-images
+* [[duplicate-background-images|Disallow duplicate background images]]
 * [[duplicate-properties|Disallow duplicate properties]]
 * errors
-* fallback-colors
-* floats
+* [[fallback-colors|Require fallback colors]]
+* [[floats|Disallow too many floats]]
 * font-faces
 * font-sizes
 * gradients
