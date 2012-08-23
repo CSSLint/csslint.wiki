@@ -5,7 +5,7 @@ Rules in alpha order by ID.
 * [[box-sizing|Disallow box sizing]]
 * [[compatible-vendor-prefixes|Require compatible vendor prefixes]]
 * [[empty-rules|Disallow empty rules]]
-* display-property-grouping
+* [[display-property-grouping|Require properties appropriate for display]]
 * [[duplicate-background-images|Disallow duplicate background images]]
 * [[duplicate-properties|Disallow duplicate properties]]
 * errors
