@@ -1,7 +1,32 @@
 Rules listed in alpha order by ID.
 
+* adjoining-classes
 * [[box-model|Beware of box model size]]
 * [[box-sizing|Disallow box sizing]]
+* compatible-vendor-prefixes
 * [[empty-rules|Disallow empty rules]]
-* errors
+* display-property-grouping
+* duplicate-background-images
 * [[duplicate-properties|Disallow duplicate properties]]
+* errors
+* fallback-colors
+* floats
+* font-faces
+* font-sizes
+* gradients
+* ids
+* import
+* important
+* known-properties
+* outline-none
+* overqualified-elements
+* qualified-headings
+* regex-selectors
+* rules-count
+* shorthand
+* text-indent
+* unique-headings
+* universal-selector
+* unqualified-attributes
+* vendor-prefix
+* zero-units
