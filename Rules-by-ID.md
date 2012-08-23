@@ -13,14 +13,14 @@ Rules in alpha order by ID.
 * [[floats|Disallow too many floats]]
 * [[font-faces|Don't use too many web fonts]]
 * [[font-sizes|Don't use too many font size declarations]]
-* gradients
-* ids
-* import
-* important
-* known-properties
-* outline-none
-* overqualified-elements
-* qualified-headings
+* [[gradients|Require all gradient definitions]]
+* [[ids|Disallow IDs in selectors]]
+* [[import|Disallow @import]]
+* [[important|Disallow !important]]
+* [[known-properties|Require use of known properties]]
+* [[outline-none|Disallow outline:none]]
+* [[overqualified-elements|Disallow overqualified elements]]
+* [[qualified-headings|Disallow qualified headings]]
 * regex-selectors
 * rules-count
 * shorthand
