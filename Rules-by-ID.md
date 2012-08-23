@@ -26,6 +26,7 @@ Rules in alpha order by ID.
 * [[shorthand|Require shorthand properties]]
 *[[star-property-hack|Disallow star hack]]
 * [[text-indent|Disallow negative text indent]]
+* [[underscore-property-hack|Disallow underscore hack]]
 * unique-headings
 * [[universal-selector|Disallow universal selector]]
 * [[unqualified-attributes|Disallow unqualified attribute selectors]]
