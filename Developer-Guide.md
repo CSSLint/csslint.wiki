@@ -27,3 +27,7 @@ There are a lot of unit tests included with CSS Lint to make sure that we're kee
 ## Section 4: [[Working with Rules]]
 
 You're finally ready to start working with rules. You may want to fix an existing rule or create a new one. This section explains how to do all of that.
+
+## Section 5: [[Contributing]]
+
+Once you've made changes that you want to share with the community, the next step is to submit those changes back via a pull request.
