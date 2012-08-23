@@ -8,7 +8,6 @@ Rules in alpha order by ID.
 * [[display-property-grouping|Require properties appropriate for display]]
 * [[duplicate-background-images|Disallow duplicate background images]]
 * [[duplicate-properties|Disallow duplicate properties]]
-* errors
 * [[fallback-colors|Require fallback colors]]
 * [[floats|Disallow too many floats]]
 * [[font-faces|Don't use too many web fonts]]
@@ -22,9 +21,8 @@ Rules in alpha order by ID.
 * [[overqualified-elements|Disallow overqualified elements]]
 * [[qualified-headings|Disallow qualified headings]]
 * [[regex-selectors|Disallow selectors that look like regular expressions]]
-* rules-count
 * [[shorthand|Require shorthand properties]]
-*[[star-property-hack|Disallow star hack]]
+* [[star-property-hack|Disallow star hack]]
 * [[text-indent|Disallow negative text indent]]
 * [[underscore-property-hack|Disallow underscore hack]]
 * [[unique-headings|Headings should only be defined once]]
