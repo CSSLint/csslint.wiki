@@ -27,7 +27,7 @@ Rules in alpha order by ID.
 *[[star-property-hack|Disallow star hack]]
 * [[text-indent|Disallow negative text indent]]
 * [[underscore-property-hack|Disallow underscore hack]]
-* unique-headings
+* [[unique-headings|Headings should only be defined once]]
 * [[universal-selector|Disallow universal selector]]
 * [[unqualified-attributes|Disallow unqualified attribute selectors]]
 * [[vendor-prefix|Require standard property with vendor prefix]]
