@@ -63,11 +63,12 @@ The command line utility has several options. You can view the options by runnin
             
     Global Options
       --help                    Displays this information.
-      --format=<format>         Indicate which format to use for output.      
+      --format=<format>         Indicate which format to use for output.
       --list-rules              Outputs all of the rules available.
       --quiet                   Only output when errors are present.
       --errors=<rule[,rule]+>   Indicate which rules to include as errors.
       --warnings=<rule[,rule]+> Indicate which rules to include as warnings.
+      --ignore=<rule,[,rule]+>  Indicate which rules to ignore completely.
       --version                 Outputs the current version number.
 
 ### --help
@@ -112,7 +113,6 @@ This command runs the `box-model` and `id` rules on the file `test.css`. The rul
 
 When both `--warnings` and `--errors` are omitted, all rules are executed.
 
-
 ### --warnings
 
 This option allows you to specify which rules to run as warnings. The rules are represented as a comma-delimited list of rule IDs, such as:
@@ -123,6 +123,13 @@ This command runs the `box-model` and `id` rules on the file `test.css`. The rul
 
 When both `--warnings` and `--errors` are omitted, all rules are executed.
 
+### --ignore
+
+This option allows you to specify which rules to turnoff. The rules are represented as a comma-delimited list of rule IDs, such as:
+
+    csslint --ignore=box-model,ids test.css
+    
+This command turns off the `box-model` and `id` rules for the file `test.css`. The rule IDs are found in the rules documentation. You can specify as many rules as you like using this option.
 
 ### --version
 
