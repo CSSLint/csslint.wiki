@@ -70,4 +70,4 @@ The following patterns are considered okay and do not cause a warning:
 
 * [CSS text-indent: An Excellent Trick To Style Your HTML Form](http://aext.net/2010/02/css-text-indent-style-your-html-form/)
 * [Stop Using the text-indent: -9999px Trick](http://luigimontanez.com/2010/stop-using-text-indent-css-trick/)
-* [Nine Techniques for CSS Image Replacment](http://css-tricks.com/630-css-image-replacement/)
+* [CSS Image Replacement Museum](http://css-tricks.com/examples/ImageReplacement/)
