@@ -84,6 +84,7 @@ This options specifies the output format for the console. There are several form
 * `lint-xml` - an XML format that can be consumed by other utilities
 * `csslint-xml` - same as `lint-xml` except the document element is `<csslint>`
 * `checkstyle-xml` - a format appropriate for consumption by [Checkstyle](http://checkstyle.sourceforge.net/)
+* `junit-xml` - a format mosts ci servers can parse
 
 For example:
 
