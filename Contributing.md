@@ -10,11 +10,11 @@ If you want to submit code, please use a GitHub pull request. This is the fastes
 
 Regardless of the changes you are making, please make sure that your pull request includes appropriate unit tests. If you're submitting a new rule,  you can find example unit tests in the `tests/rules` directory. If you're submitting a change to the core of CSS Lint, update or add to the units tests in the `tests/core` directory. 
 
-**Note:** The CLI interface currently doesn't have unit tests, we are working on including those. If you're making a change to the CLI, you can either create some new unit tests or do some very thorough testing and report the results in the poll request.
+**Note:** The CLI interface currently doesn't have unit tests, we are working on including those. If you're making a change to the CLI, you can either create some new unit tests or do some very thorough testing and report the results in the pull request.
 
 ## CLI Changes
 
-If you are submitting changes to the CLI, the changes must work in all three environments: Windows Script Host (WSH), Rhino, and Node.js. Please make sure to test your changes in each of these environments before submitting the poll request. The most common reason why CLI patches are declined is because they only work in one or two environments.
+If you are submitting changes to the CLI, the changes must work in all three environments: Windows Script Host (WSH), Rhino, and Node.js. Please make sure to test your changes in each of these environments before submitting the pull request. The most common reason why CLI patches are declined is because they only work in one or two environments.
 
 ## Browser and Command Line
 
