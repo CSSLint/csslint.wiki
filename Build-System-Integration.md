@@ -71,7 +71,7 @@ Read more about [wro4j-maven-plugin](http://code.google.com/p/wro4j/wiki/MavenPl
 It's also easy to use CSS Lint as part of your [Gradle](http://www.gradle.org) build system. 
 
 ### Using Rhino
-If you're using Rhino as your JavaScript engine, then make sure to download the Rhino version of CSS Lint from Git. Then, place the following target in your build.xml file:
+If you're using Rhino as your JavaScript engine, then make sure to download the Rhino version of CSS Lint from Git. Then, place the following target in your build.gradle file:
 
     configurations {
         // Add Rhino to your existing configurations
