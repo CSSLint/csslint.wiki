@@ -25,6 +25,7 @@ The following rules flag for compatibility problems across browsers and browser 
 * [[Require fallback colors]]
 * [[Disallow star hack]] (new in v0.9.8)
 * [[Disallow underscore hack]] (new in v0.9.8)
+* [[Bulletproof font-face]] (future)
 
 ## Performance
 
