@@ -10,7 +10,7 @@ When using @font-face to declare multiple font types for cross browser compatibi
 	}
 ```
 
-Will cause a 404 in IE 6, 7, and 8.  The fix is to add a question mark after the first font declaration, so IE sees the rest of the property value as a query string.  This is a correct example:
+Will cause a 404 in IE 6, 7, and 8.  The fix is to add a question mark after the first font URL, so IE sees the rest of the property value as a query string.  This is a correct example:
 
 ```css
 @font-face {
