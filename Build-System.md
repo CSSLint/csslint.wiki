@@ -1,6 +1,6 @@
 CSS Lint uses a build system to make updating code faster and easier. Doing so allows a simple, clean directory and file structure that is easy to navigate and expand upon without needing to reference dozens of JavaScript files in a page. Understanding the build system is key to working with the CSS Lint source code.
 
-### Installing Ant
+## Installing Ant
 
 In order to build CSS Lint, you must first download and install [Ant](http://ant.apache.org). Ant is a Java-based command line build tool that works with the `build.xml` file found in the root directory. 
 
@@ -14,7 +14,19 @@ If you're using Ubuntu, you can simply type:
     
 Other operating systems should refer to http://ant.apache.org/manual/install.html for more information.
 
-### The build targets
+### Installing Node.js
+
+The CSS Lint build system requires Node.js to run its unit tests. Go to http://nodejs.org to download and install the latest stable version for your operating system. 
+
+Most of the installers come with [npm](http://npmjs.org) already installed, but if for some reason it doesn't work on your system, you can install it manually using the instructions on the website.
+
+### Installing YUI Test
+
+The CSS Lint unit tests are written using [YUI Test](http://yuilibrary.com/projects/yuitest), which you can install using npm via:
+
+    npm install -g yuitest
+
+## The build targets
 
 Ant works by defining build targets. A target is really just a collection of steps to take. CSS Lint has several build targets:
 
