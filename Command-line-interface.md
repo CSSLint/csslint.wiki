@@ -136,7 +136,7 @@ This command turns off the `box-model` and `id` rules for the file `test.css`. T
 
 This option outputs the version of CSS Lint that is being used.
 
-## Configuration Files (new in v0.9.9)
+## Configuration Files
 
 You can also specify any of the command line configuration options in a `.csslintrc` file. The CSS Lint CLI always checks the current working directory to see if there is a `.csslintrc` file present. If so, options are first read from the file and then read from the command line, so the command line arguments will override anything that's in the file.
 
@@ -148,3 +148,14 @@ The arguments in the file can be specified either on one line, as when using the
 ```
 
 If no `.csslintrc` file is present in the current working directory, then  only the command line arguments are used.
+
+## Embedded Rulesets (new in v0.9.10)
+
+If you want your CSS to always follow a certain set of rules, you can also embed the rule information directly in the CSS. The information is contained within a CSS comment and should be at the top of the file. Within the comment, you can specify a comma delimited list of rules and how they should apply. The rule is set to `true` to cause an error or `false` to ignore. If you want to use the default settings, and simply omit the rule completely. Here's a basic example:
+
+```css
+/*csslint empty-rules: false, important: true*/
+.button {}
+```
+
+This code tells CSS lint to ignore the `empty-rules` rule and to classify the `important` rule as an error. All of the other rules will be applied using the information provided by the command line.
