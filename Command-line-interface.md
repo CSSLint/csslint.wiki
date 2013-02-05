@@ -69,6 +69,7 @@ The command line utility has several options. You can view the options by runnin
       --errors=<rule[,rule]+>   Indicate which rules to include as errors.
       --warnings=<rule[,rule]+> Indicate which rules to include as warnings.
       --ignore=<rule,[,rule]+>  Indicate which rules to ignore completely.
+      --exclude-list=<file|dir[,file|dir]+> Indicate which files/directories to exclude from being linted.
       --version                 Outputs the current version number.
 
 ### --help
@@ -131,6 +132,12 @@ This option allows you to specify which rules to turnoff. The rules are represen
     csslint --ignore=box-model,ids test.css
     
 This command turns off the `box-model` and `id` rules for the file `test.css`. The rule IDs are found in the rules documentation. You can specify as many rules as you like using this option.
+
+### --exclude-list
+
+This option specifies the files and directories to ignore. You can specify more than one file or directory using a comma, such as:
+
+    --exclude-list=style.css,extras/
 
 ### --version
 
