@@ -1,4 +1,4 @@
-Negative text indents are typically used to hide text off-screen for accessibility purposes. Often used as part of an image replacement technique, using a negative text indent ensures that screen readers will read the text even though it appears offscreen. Using `visiblity: hidden` or `display: none` causes the text to be skipped by screen readers, so a negative text indent has been deemed as better for accessibility.
+Negative text indents are typically used to hide text off-screen for accessibility purposes. Often used as part of an image replacement technique, using a negative text indent ensures that screen readers will read the text even though it appears offscreen. Using `visibility: hidden` or `display: none` causes the text to be skipped by screen readers, so a negative text indent has been deemed as better for accessibility.
 
 The technique usually involves a very large negative number such as `-999px` or `-9999px`, such as:
 
