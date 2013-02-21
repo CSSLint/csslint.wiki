@@ -2,7 +2,7 @@ As of December 2011, there is still no standard CSS gradient implementation, whi
 
 * `-ms-linear-gradient` and `-ms-radial-gradient` for Internet Explorer 10+
 * `-moz-linear-gradient` and `-moz-radial-gradient` for Firefox 3.6+
-* `-o-linear-gradient` and `-o-radial-gradient` for Firefox 3.6+
+* `-o-linear-gradient` and `-o-radial-gradient` for Opera 11.10+
 * `-webkit-linear-gradient` and `-webkit-radial-gradient` for Safari 5+ and Chrome
 * `-webkit-gradient` for Safari 4+ and Chrome (aka "Old WebKit")
 
