@@ -45,7 +45,7 @@ For Windows, create a file named `csslint.bat` and add the following to the file
 For Linux/Mac, create a file named `csslint` and add the following to the file:
 
     #!/bin/bash
-    java -jar js.jar csslint-rhino.js $@
+    java -jar js.jar csslint-rhino.js "$@"
     
 After creating the file, you need to ensure it can be executed, so go to the command line and type:
 
