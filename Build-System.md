@@ -4,6 +4,10 @@ CSS Lint uses a build system to make updating code faster and easier. Doing so a
 
 In order to build CSS Lint, you must first download and install [Ant](http://ant.apache.org). Ant is a Java-based command line build tool that works with the `build.xml` file found in the root directory. 
 
+If you're using Windows, you can install Ant via [Chocolatey](http://chocolatey.org/):
+
+    cinst apache.ant
+
 If you're using Mac OS X, Ant is already installed for you. If for some reason it's not installed, be sure to install MacPorts and run:
 
     sudo port install apache-ant
