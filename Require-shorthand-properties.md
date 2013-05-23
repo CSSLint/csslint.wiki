@@ -35,7 +35,7 @@ The following patterns are considered warnings:
     margin-left: 10px;
     margin-right: 10px;
     margin-top: 20px;
-    margin-bottom: 30xp
+    margin-bottom: 30px;
 }
 
 .mybox {
