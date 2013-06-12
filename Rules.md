@@ -11,6 +11,7 @@ The following rules point out potential errors in your CSS.
 * [[Disallow duplicate properties]]
 * [[Disallow empty rules]]
 * [[Require use of known properties]]
+* [[Avoid un-anchored hovers ]]
 
 ## Compatibility
 
