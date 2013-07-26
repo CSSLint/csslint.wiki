@@ -13,6 +13,10 @@ While the CSS Lint project does not include IDE support by default, several grou
 
 Cloud9 IDE has CSS Lint support built-in by default. Read the announcement here: http://cloud9ide.posterous.com/recent-improvements-to-cloud9
 
+## Brackets
+
+* CSSLint extension by Raymond Camden: https://github.com/cfjedimaster/brackets-csslint
+
 ## ShiftEdit
 
 ShiftEdit has CSS Lint support built-in by default. Read the announcement here: http://shiftedit.net/blog/code-folding-edit-in-new-tab-css-lint
