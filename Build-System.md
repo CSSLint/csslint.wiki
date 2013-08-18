@@ -31,7 +31,7 @@ In order to run a particular target, go into the `csslint` directory and use the
   
 If you want to lint everything, type:
 
-    ant lint
+    grunt lint
     
 Since `test` is the default target, you can shorten this by simply typing:
 
