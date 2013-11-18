@@ -23,4 +23,4 @@ You can integrate CSS Lint into your favorite IDE to make checking your CSS code
 The developer guide contains information for CSS Lint developers. If you want to contribute to the project, or even just tinker on your own, this guide explains how to get the source and work with it.
 
 ## Translation
-[CSS Lint wiki in Korean (translation is in progress)](https://github.com/hyunchulkwak/csslint/wiki)
+* [CSS Lint wiki in Korean (translation is in progress)](https://github.com/hyunchulkwak/csslint/wiki)
