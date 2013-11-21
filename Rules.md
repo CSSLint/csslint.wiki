@@ -63,3 +63,6 @@ These rules are based on the principles of OOCSS.
 
 * [[Disallow qualified headings]]
 * [[Headings should only be defined once]]
+
+## Translation
+* [Read this in Korean](https://github.com/hyunchulkwak/csslint/wiki/%EA%B7%9C%EC%B9%99)
