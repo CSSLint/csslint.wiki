@@ -9,3 +9,10 @@ Creating a new release with Grunt is relatively easy. Most tasks will be done fo
 If you need examples to follow you can see both the CHANGELOG and the release history on github.
 
 Next, you are ready to release to the website. Documentation for that push process can be found in the website repo.
+
+## Releasing to NPM
+
+1. Login to NPM with npm adduser if you haven't already logged in on your machine
+1. git checkout v0.10.0 to get the tag/commit to publish
+1. Copy the README into release/npm (not necessary going forward)
+1. npm publish release/npm which will pack everything up and publish it to NPM
