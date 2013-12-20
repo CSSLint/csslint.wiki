@@ -147,3 +147,7 @@ If you're using Ruby on Rails and Rake as your build system, you can use the [Ru
 If you're using Grunt v0.3.x as your build system, you can use the [Grunt CSS](https://github.com/jzaefferer/grunt-css) task for easier integration.
 
 If you're using Grunt v0.4.x as your build system, you can use the [Grunt Contrib CSSLint](https://github.com/gruntjs/grunt-contrib-csslint) task for easier integration.
+
+## Compass
+
+If you're using [Sass](http://sass-lang.com/) with [Compass](http://compass-style.org/) for CSS preprocessing, you can use the [compass-csslint](http://comcast.github.io/compass-csslint/) Ruby gem to easily run CSS Lint against your generated CSS.
