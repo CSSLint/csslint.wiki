@@ -34,3 +34,7 @@ The Visual Studio extension CSSCop brings CSS Lint support directly into the IDE
 A couple of implementations for using CSS Lint with [Emacs](http://www.gnu.org/software/emacs)' flymake-mode exists:
 * http://marmalade-repo.org/packages/flymake-csslint
 * http://marmalade-repo.org/packages/flymake-css
+
+## Atom
+
+* CSSLint extension by @tcarlsen: https://github.com/tcarlsen/atom-csslint
