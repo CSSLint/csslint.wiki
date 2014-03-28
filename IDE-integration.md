@@ -38,3 +38,4 @@ A couple of implementations for using CSS Lint with [Emacs](http://www.gnu.org/s
 ## Atom
 
 * CSSLint extension by @tcarlsen: https://github.com/tcarlsen/atom-csslint
+* Generic code linting support including CSSLint: https://github.com/yujinakayama/atom-lint
