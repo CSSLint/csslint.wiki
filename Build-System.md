@@ -60,7 +60,7 @@ If you want to run CSS lint on node against a specific css file during developme
 
 1. Make changes
 1. Run `grunt test` to build and run tests on the command line
-1. Run `[sudo] npm link` (in the build/npm dir)
+1. Run `[sudo] npm link` (in the release/npm dir)
 1. Run `csslint <options> <file-name>` 
 
 You'll have to do this each time you make a change. It can be helpful to begin development using only tests, then when the code is more or less stable, test it against specific files.
