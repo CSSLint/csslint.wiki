@@ -2,7 +2,7 @@ CSS Lint is hosted at [GitHub](http://www.github.com) and uses [Git](http://git-
 
 If you simply want to create a local copy of the source to play with, you can clone the main repository using this command:
 
-    git clone git://github.com/stubbornella/csslint.git
+    git clone git://github.com/CSSLint/csslint.git
 
 If you're planning on contributing to CSS Lint, then it's a good idea to fork the repository. You can find instructions for forking a repository at https://help.github.com/articles/fork-a-repo. After forking the CSS Lint repository, you'll want to create a local copy of your fork.
 
