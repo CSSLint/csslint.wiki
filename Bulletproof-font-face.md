@@ -56,7 +56,7 @@ The following patterns are considered okay and do not cause warnings:
 
 This rule requires that the first font declared is a .eot file with a query string, but doesn't check the order of the remaining fonts (which is irrelevant, assuming you have the .eot file first).
 
-This rule is currently committed to this repository, but it has not made it into a release yet.  It should appear in the forthcoming 0.9.10 or 1.0.0 release (whichever comes first).  
+This rule was added in v0.9.10.  
 
 ## Further Reading
 
