@@ -64,4 +64,4 @@ These rules are based on the principles of OOCSS.
 * [[Headings should only be defined once]]
 
 ## Translation
-* [Read these Rules in Korean](https://github.com/hyunchulkwak/csslint/wiki/%EA%B7%9C%EC%B9%99)
+* [Read this in Korean](https://github.com/hyunchulkwak/csslint/wiki/%EA%B7%9C%EC%B9%99)
