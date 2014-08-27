@@ -8,7 +8,7 @@ Other general rules based on `display` are:
 * `display: block` should not use `vertical-align`.
 * `display: table-*` should not use `margin` (and all variants) or `float`.
 
-Removed the ignored or problematic properties decreases file size thereby improving performance.
+Removing the ignored or problematic properties decreases file size thereby improving performance.
 
 ## Rule Details
 
@@ -36,9 +36,9 @@ The following patterns are considered warnings:
     float: left;
 }
 
-/* table and margin */
+/* table-cell and margin */
 .mybox {
-    display: table;
+    display: table-cell;
     margin: 10px;
 }
 ```
@@ -50,6 +50,12 @@ The following patterns are considered okay and do not cause warnings:
 .mybox {
     display: inline;
     margin-left: 10px;
+}
+
+/* table and margin */
+.mybox {
+    display: table;
+    margin-bottom: 10px;
 }
 ```
 
