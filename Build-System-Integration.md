@@ -151,3 +151,13 @@ If you're using Grunt v0.4.x as your build system, you can use the [Grunt Contri
 ## Compass
 
 If you're using [Sass](http://sass-lang.com/) with [Compass](http://compass-style.org/) for CSS preprocessing, you can use the [compass-csslint](http://comcast.github.io/compass-csslint/) Ruby gem to easily run CSS Lint against your generated CSS.
+
+## Git
+
+If you are using Git for source control, [overcommit](https://github.com/brigade/overcommit) is a fully configurable and extendable Git hook manager that includes out-of-the-box support for running CSS Lint as a Git pre-commit hook. Just include this in your `.overcommit.yml` file:
+
+```yaml
+PreCommit:
+  CssLint:
+    enabled: true
+```
