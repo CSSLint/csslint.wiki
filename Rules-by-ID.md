@@ -3,6 +3,7 @@ Rules in alpha order by ID.
 * [[adjoining-classes|Disallow adjoining classes]]
 * [[box-model|Beware of box model size]]
 * [[box-sizing|Disallow box sizing]]
+* [[bulletproof-font-face|Bulletproof font face]]
 * [[compatible-vendor-prefixes|Require compatible vendor prefixes]]
 * [[empty-rules|Disallow empty rules]]
 * [[display-property-grouping|Require properties appropriate for display]]
