@@ -49,7 +49,7 @@ The following patterns are considered warnings:
 The following patterns are considered okay and do not cause warnings:
 
 ```css
-/* fallback color before newer format */
+/* single instance of URL */
 .icons {
     background: url(sprite.png) no-repeat;
 }
