@@ -34,3 +34,10 @@ Keep in mind when submitting a rule that the rule must make sense to be enabled 
 ## Testing
 
 Along with submitting unit tests, please make sure that you have used the built-in testing capabilities in the CSS Lint build system. At a minimum, you should run `grunt test`. That generates all of the built files and runs all of the unit tests in the project. It also checks for JavaScript stylistic issues using JSHint. No pull requests will be accepted if either JSHint or any unit test doesn't pass.
+
+## Core Maintainers
+
+Be decent to each other. Racism, misogyny, ableism, etc. will not be tolerated no matter how much code you write. @@@ Replace this with something better written and thought out (by others) @@@ 
+
+* Don't merge your own pull request
+* Make sure there is rough consensus with other maintainers before you merge someone else's request
