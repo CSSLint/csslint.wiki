@@ -4,7 +4,7 @@ When  <!DOCTYPE> Strict is set, IE expects the :hover selector to always be anch
 
 Rule ID: `non-link-hover`
 
-This rule checks that the :hover selector is always anchored with the ```<a>``` element otherwise its throws an error, Having un-anchored :hovers can have serve performance degradation in IE7. IE8 is also effected by this issue but to a lesser degree. 
+This rule checks that the :hover selector is always anchored with the ```<a>``` element otherwise it throws an error, Having un-anchored :hovers can can lead to performance degradation in IE7. IE8 is also affected by this issue but to a lesser degree. 
 
 The following patterns will cause an error:
 
