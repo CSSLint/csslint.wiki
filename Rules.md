@@ -6,62 +6,62 @@ The most important rule, as far as CSS Lint is concerned, is to ensure there are
 
 The following rules point out potential errors in your CSS.
 
-* [[Beware of box model size]]
-* [[Require properties appropriate for display]]
-* [[Disallow duplicate properties]]
-* [[Disallow empty rules]]
-* [[Require use of known properties]]
+* `box-model`: [[Beware of box model size]]
+* `display-property-grouping`: [[Require properties appropriate for display]]
+* `duplicate-properties`: [[Disallow duplicate properties]]
+* `empty-rules`: [[Disallow empty rules]]
+* `known-properties`: [[Require use of known properties]]
 
 ## Compatibility
 
 The following rules flag for compatibility problems across browsers and browser settings.
 
-* [[Disallow adjoining classes]]
-* [[Disallow box-sizing]]
-* [[Require compatible vendor prefixes]]
-* [[Require all gradient definitions]]
-* [[Disallow negative text-indent]]
-* [[Require standard property with vendor prefix]]
-* [[Require fallback colors]]
-* [[Disallow star hack]]
-* [[Disallow underscore hack]]
-* [[Bulletproof font-face]] (new in v0.9.10)
+* `adjoining-classes`: [[Disallow adjoining classes]]
+* `box-sizing`: [[Disallow box-sizing]]
+* `compatible-vendor-prefixes`: [[Require compatible vendor prefixes]]
+* `gradients`: [[Require all gradient definitions]]
+* `text-indent`: [[Disallow negative text-indent]]
+* `vendor-prefix`: [[Require standard property with vendor prefix]]
+* `fallback-colors`: [[Require fallback colors]]
+* `star-property-hack`: [[Disallow star hack]]
+* `underscore-property-hack`: [[Disallow underscore hack]]
+* `bulletproof-font-face`: [[Bulletproof font-face]] (new in v0.9.10)
 
 ## Performance
 
 The following rules are aimed at improving CSS performance, including runtime performance and overall code size.
 
-* [[Don't use too many web fonts]]
-* [[Disallow @import]]
-* [[Disallow selectors that look like regular expressions]]
-* [[Disallow universal selector]]
-* [[Disallow unqualified attribute selectors]]
-* [[Disallow units for zero values]]
-* [[Disallow overqualified elements]]
-* [[Require shorthand properties]]
-* [[Disallow duplicate background images]]
+* `font-faces`: [[Don't use too many web fonts]]
+* `import`: [[Disallow @import]]
+* `regex-selectors`: [[Disallow selectors that look like regular expressions]]
+* `universal-selector`: [[Disallow universal selector]]
+* `unqualified-attributes`: [[Disallow unqualified attribute selectors]]
+* `zero-units`: [[Disallow units for zero values]]
+* `overqualified-elements`: [[Disallow overqualified elements]]
+* `shorthand`: [[Require shorthand properties]]
+* `duplicate-background-images`: [[Disallow duplicate background images]]
 
 ## Maintainability & Duplication
 
 These rules help to ensure your code is readable and maintainable by others.
 
-* [[Disallow too many floats]]
-* [[Don't use too many font-size declarations]]
-* [[Disallow IDs in selectors]]
-* [[Disallow !important]]
+* `floats`: [[Disallow too many floats]]
+* `font-sizes`: [[Don't use too many font-size declarations]]
+* `ids`: [[Disallow IDs in selectors]]
+* `important`: [[Disallow !important]]
 
 ## Accessibility
 
 These rules are designed to pick out possible accessibility issues.
 
-* [[Disallow outline:none]]
+* `outline-none`: [[Disallow outline:none]]
 
 ## OOCSS
 
 These rules are based on the principles of OOCSS.
 
-* [[Disallow qualified headings]]
-* [[Headings should only be defined once]]
+* `qualified-headings`: [[Disallow qualified headings]]
+* `unique-headings`: [[Headings should only be defined once]]
 
 ## Translation
 * [Read this in Korean](https://github.com/hyunchulkwak/csslint/wiki/%EA%B7%9C%EC%B9%99)
