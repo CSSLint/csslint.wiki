@@ -167,4 +167,4 @@ The following patterns are considered okay and do not cause warnings:
 
 ## Further Reading
 
-* [The Skinny on CSS Attribute Selectors](http://css-tricks.com/5591-attribute-selectors/)
+* [The Skinny on CSS Attribute Selectors](https://css-tricks.com/attribute-selectors/)
