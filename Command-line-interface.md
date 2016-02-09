@@ -23,7 +23,7 @@ Such as:
 
 To run on Rhino, first download the Rhino JAR file from http://www.mozilla.org/rhino/. The recommended minimum version number is 1.6. 
 
-Next, download the latest csslint-rhino.js file from https://github.com/stubbornella/csslint/tree/master/release
+Next, download the latest csslint-rhino.js file from https://github.com/CSSLint/csslint/tree/master/dist
 
 To run CSS Lint, use the following format:
 
