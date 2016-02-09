@@ -1,3 +1,4 @@
+## Ignoring whole sections of CSS
 Sometimes you don't want to lint all parts of your CSS, for example imported normalize stuff which often does some magic to make browsers behave.
 For this you can use inline comments `/* csslint ignore:start */` and `/* csslint ignore:end */` to mark parts of the stylesheet to be ignored.
 
@@ -10,5 +11,15 @@ Here's an example (which would need some processing to actually inline the norma
 body {
   background: #333;
   color: #eee;
+}
+```
+
+## Ignoring rules per line
+```
+.foo.bar { /* csslint allow: adjoining-classes */
+    margin: 0;
+}
+.baz.qux {
+    fill: none !important; /* csslint allow: known-properties, important */
 }
 ```
