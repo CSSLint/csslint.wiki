@@ -16,7 +16,7 @@ body {
 
 ## Ignoring rules per line
 Maybe you want to use a certain rule in your project, but just not for a specific part of it; or you temporarily need a hack to pass the code quality check. The "csslint allow" directive allows you to ignore pre-specified errors on a per-line basis:
-```
+```css
 .foo.bar { /* csslint allow: adjoining-classes */
     margin: 0;
 }
