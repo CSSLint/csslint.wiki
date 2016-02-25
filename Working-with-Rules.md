@@ -5,6 +5,7 @@ CSSLint.addRule({
 	id: "rule-id",
 	name: "Rule name",
 	desc: "Short description of rule",
+	url: "http://documentation/url.html",
 	browsers: "Affected browsers",
 
 	//initialization
