@@ -166,3 +166,5 @@ If you want your CSS to always follow a certain set of rules, you can also embed
 ```
 
 This code tells CSS lint to ignore the `empty-rules` rule and to classify the `important` rule as an error. All of the other rules will be applied using the information provided by the command line.
+
+The comment formatting must must start in the manner shown (eg `/*csslint ... */`, no spaces between the opening comment marker) in order to be valid.
