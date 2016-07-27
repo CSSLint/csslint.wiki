@@ -30,6 +30,9 @@ Eclipse Orion has CSS Lint support built-in by default. Read the announcement he
 
 The Visual Studio extension CSSCop brings CSS Lint support directly into the IDE. Can be downloaded here: http://visualstudiogallery.msdn.microsoft.com/a921b98e-9430-4be2-bf53-1169e12bdb50
 
+## Visual Studio 2015 and newer
+The Visual Studio extension Web Analyzer brings CSS Lint support directly into the IDE.  It can downloaded here: https://visualstudiogallery.msdn.microsoft.com/6edc26d4-47d8-4987-82ee-7c820d79be1d
+
 ## Emacs
 
 A couple of implementations for using CSS Lint with [Emacs](http://www.gnu.org/software/emacs)' flymake-mode exists:
