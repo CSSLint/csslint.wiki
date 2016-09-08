@@ -46,3 +46,4 @@ The following patterns are considered warnings:
 
 * [Don't use IDs in CSS selectors?](http://oli.jp/2011/ids/)
 * [Don't use ID selectors in CSS](http://screwlewse.com/2010/07/dont-use-id-selectors-in-css/)
+* [CSS Specificity Should Be (Mostly) Irrelevant](https://www.impressivewebs.com/css-specificity-irrelevant/)
