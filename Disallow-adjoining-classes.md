@@ -36,7 +36,7 @@ That new class, `baz`, must now be added to the original HTML element. This is a
 
 ## Rule Details
     
-Rule ID: ``adjoining-classes``
+Rule ID: `adjoining-classes`
 
 This rule is intended to flag uses of adjoining classes that will fail in Internet Explorer 6 and earlier.
 
