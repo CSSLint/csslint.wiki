@@ -49,6 +49,7 @@ These rules help to ensure your code is readable and maintainable by others.
 * `font-sizes`: [[Don't use too many font-size declarations]]
 * `ids`: [[Disallow IDs in selectors]]
 * `important`: [[Disallow !important]]
+* `order-alphabetical`: [[Disallow non alphabetical]]
 
 ## Accessibility
 
