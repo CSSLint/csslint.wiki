@@ -47,3 +47,9 @@ A couple of implementations for using CSS Lint with [Emacs](http://www.gnu.org/s
 ## Vim
 
 * csslint: https://github.com/bolasblack/csslint.vim
+
+## Codacy
+
+Although it is not an IDE, with [Codacy](https://www.codacy.com) you have CSSLint analysis out-of-the-box, and it is free for open source projects.
+
+* csslint docker: https://github.com/codacy/codacy-csslint
