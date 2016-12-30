@@ -66,3 +66,5 @@ The following patterns are considered okay and do not cause a warning:
 * [Multiple Classes in IE](http://www.ryanbrill.com/archives/multiple-classes-in-ie/)
 * [IE and CSS Class Chaining](http://iamtotti.com/blog/2010/02/ie-and-css-class-chaining/)
 * [Multiple CSS Classes & A Little Known IE6 Hack](http://www.oppenheim.com.au/2009/05/24/multiple-css-classes-a-little-known-ie6-hack/)
+
+ 
