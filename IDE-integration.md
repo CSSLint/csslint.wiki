@@ -47,6 +47,7 @@ A couple of implementations for using CSS Lint with [Emacs](http://www.gnu.org/s
 ## Vim
 
 * csslint: https://github.com/bolasblack/csslint.vim
+* neomake: https://github.com/neomake/neomake
 
 ## Codacy
 
