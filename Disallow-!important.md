@@ -18,4 +18,4 @@ The following patterns are considered warnings:
 
 * [Don't use !important](http://james.padolsey.com/usability/dont-use-important/)
 * [!important CSS Declarations: How and When to Use Them](http://coding.smashingmagazine.com/2010/11/02/the-important-css-declaration-how-and-when-to-use-it/)
-* [When using !important is the right choice](http://css-tricks.com/9462-when-using-important-is-the-right-choice/)
+* [When using !important is the right choice](https://css-tricks.com/?p=9462)
