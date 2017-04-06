@@ -9,19 +9,19 @@ To run CSS Lint on Node.js, you must have npm installed. If npm is not installed
 Once npm is installed, run the following
 
     npm install -g csslint
-    
+
 This installs the CSS Lint CLI from the npm repository. To run CSS Lint, use the following format:
 
     csslint [options] [file|dir]*
-    
+
 Such as:
 
     csslint file1.css file2.css
-    
+
 
 ## Running on Rhino
 
-To run on Rhino, first download the Rhino JAR file from http://www.mozilla.org/rhino/. The recommended minimum version number is 1.6. 
+To run on Rhino, first download the Rhino JAR file from http://www.mozilla.org/rhino/. The recommended minimum version number is 1.6.
 
 Next, download the latest csslint-rhino.js file from https://github.com/CSSLint/csslint/tree/master/dist
 
@@ -32,25 +32,25 @@ To run CSS Lint, use the following format:
 Such as:
 
     java -jar js.jar csslint-rhino.js file1.css file2.css
-    
+
 ### Prettier Syntax
 
-It's recommended to create a shell script to wrap the CSS Lint functionality so you can use the same syntax as the Node.js CLI. 
+It's recommended to create a shell script to wrap the CSS Lint functionality so you can use the same syntax as the Node.js CLI.
 
 For Windows, create a file named `csslint.bat` and add the following to the file:
 
     @echo off
     java -jar js.jar csslint-rhino.js %*
-    
+
 For Linux/Mac, create a file named `csslint` and add the following to the file:
 
     #!/bin/bash
     java -jar js.jar csslint-rhino.js "$@"
-    
+
 After creating the file, you need to ensure it can be executed, so go to the command line and type:
 
     chmod +x csslint
-    
+
 For all systems, you need to make sure that the shell script exists in the same directory as the Rhino JAR file and the `csslint-rhino.js` file, otherwise you'll need to change the files according to where those are located.
 
 Once these steps are complete, you should be able to execute CSS Lint by using the same format as the Node.js CLI.
@@ -60,7 +60,7 @@ Once these steps are complete, you should be able to execute CSS Lint by using t
 The command line utility has several options. You can view the options by running `csslint --help`.
 
     Usage: csslint [options]* [file|dir]*
-            
+
     Global Options
       --help                    Displays this information.
       --format=<format>         Indicate which format to use for output.
@@ -90,11 +90,11 @@ This options specifies the output format for the console. There are several form
 For example:
 
     csslint --format=lint-xml test.css
-    
+
 When specified, the given format is output to the console. If you'd like to save that output into a file, you can do so on the command line like so:
 
     csslint --format=lint-xml test.css > results.xml
-    
+
 This saves the output into the `results.xml` file.
 
 ### --list-rules
@@ -110,7 +110,7 @@ Normally, CSS Lint outputs information about every file that is checked regardle
 This option allows you to specify which rules to run as errors, resulting in a non-zero exit code. The rules are represented as a comma-delimited list of rule IDs, such as:
 
     csslint --errors=box-model,ids test.css
-    
+
 This command runs the `box-model` and `id` rules on the file `test.css`. The rule IDs are found in the rules documentation. You can specify as many rules as you like using this option.
 
 When both `--warnings` and `--errors` are omitted, all rules are executed.
@@ -120,7 +120,7 @@ When both `--warnings` and `--errors` are omitted, all rules are executed.
 This option allows you to specify which rules to run as warnings. The rules are represented as a comma-delimited list of rule IDs, such as:
 
     csslint --warnings=box-model,ids test.css
-    
+
 This command runs the `box-model` and `id` rules on the file `test.css`. The rule IDs are found in the rules documentation. You can specify as many rules as you like using this option.
 
 When both `--warnings` and `--errors` are omitted, all rules are executed.
@@ -130,7 +130,7 @@ When both `--warnings` and `--errors` are omitted, all rules are executed.
 This option allows you to specify which rules to turnoff. The rules are represented as a comma-delimited list of rule IDs, such as:
 
     csslint --ignore=box-model,ids test.css
-    
+
 This command turns off the `box-model` and `id` rules for the file `test.css`. The rule IDs are found in the rules documentation. You can specify as many rules as you like using this option.
 
 ### --exclude-list
@@ -147,11 +147,17 @@ This option outputs the version of CSS Lint that is being used.
 
 You can also specify any of the command line configuration options in a [`.csslintrc`](https://github.com/ebednarz/csslintrc/blob/master/.csslintrc) file. The CSS Lint CLI always checks the current working directory to see if there is a `.csslintrc` file present. If so, options are first read from the file and then read from the command line, so the command line arguments will override anything that's in the file.
 
-The arguments in the file can be specified either on one line, as when using the CLI, or each on their own line. For example:
 
 ```
---errors=important
---warnings=import
+{
+  "ignore": [
+    "adjoining-classes"
+  ],
+  "warnings": [
+  ],
+  "errors": [
+  ]
+}
 ```
 
 If no `.csslintrc` file is present in the current working directory, then  only the command line arguments are used.
