@@ -127,5 +127,5 @@ Once you've written a rule, you can decide whether the rule is generic enough to
 1. Rules must be accompanied by unit tests.
 1. Rules must work both in the browser and with the CLIs. We can't accept any rules that don't work in all environments.
 1. In your pull request include:
-  1. The use case for the rule - what is it trying to prevent or flag?
-  1. Which browsers are affected.
+    1. The use case for the rule - what is it trying to prevent or flag?
+    1. Which browsers are affected.
