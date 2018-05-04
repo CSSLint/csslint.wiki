@@ -1,4 +1,26 @@
-What the hell is going on here? I followed this link from a VS CSS error, and I find an empty wiki page? Why isn't there a proper discussion or explanation of what the problem is? Is this project being run by clowns?
+An empty rule is one that doesn't contain any properties, such as:
 
-I am seeing VS throw a false csslint error when I declare a :root rule with defined color variables, so clearly it isn't an empty rule. I am seeing this a bug in csslint, because it doesn't properly recognize a documented feature of css.
+```css
+.foo {
+}
+```
+    
+A lot of times, empty rules appear as a result of refactoring without further cleanup. Eliminating empty rules results in smaller file sizes and less style information for the browser to deal with.
 
+## Rule Details
+
+Rule ID: `empty-rules`
+
+This rule warns when an empty rule is found in the CSS. The following patterns are considered warnings:
+
+```css
+.mybox { }
+
+.mybox {
+
+}
+
+.mybox {
+    /* a comment */
+}
+```
