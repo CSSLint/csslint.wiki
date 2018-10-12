@@ -1,6 +1,6 @@
 .employee-photo {
 
-    position      : relative;
+    position: relative;
     overflow      : hidden;
     height        : 250px;
     width         : 200px;
