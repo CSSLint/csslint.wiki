@@ -8,6 +8,6 @@
     margin-bottom : 10px;
     padding       : 5px;
 
-    cursor        : pointer;
+    cursor        : pointer
     border        : 2px solid #dbdbdb;
 }
