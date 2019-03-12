@@ -9,5 +9,5 @@
     padding       : 5px;
 
     cursor        : pointer;
-    border        : 1px solid #dbdbdb;
+    border        : 2px solid #dbdbdb;
 }
