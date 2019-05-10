@@ -20,6 +20,8 @@ This rule warns when an empty rule is found in the CSS. The following patterns a
 
 }
 
+.mybox { /* a comment */ }
+
 .mybox {
     /* a comment */
 }
