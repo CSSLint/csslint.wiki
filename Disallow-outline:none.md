@@ -68,5 +68,5 @@ a:focus {
 
 ## Further Reading
 
-* [Removing the dotted outline](http://css-tricks.com/829-removing-the-dotted-outline/)
+* [Removing the dotted outline](https://css-tricks.com/removing-the-dotted-outline/)
 * http://outlinenone.com/
