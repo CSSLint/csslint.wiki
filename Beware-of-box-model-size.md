@@ -77,5 +77,5 @@ The following patterns are considered okay and do not cause warnings:
 
 ## Further Reading
 
-* [The CSS Box Model](http://css-tricks.com/2841-the-css-box-model/)
+* [The CSS Box Model](https://css-tricks.com/the-css-box-model/)
 * [Understanding the Box Model](http://blog.simonwillison.net/post/58225400497/theboxmodel)
