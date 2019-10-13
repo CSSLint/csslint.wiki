@@ -45,5 +45,5 @@ The following patterns are considered warnings:
 
 ## Further Reading
 
-* [Box Sizing](http://css-tricks.com/7323-box-sizing/)
+* [Box Sizing](http://css-tricks.com/box-sizing/)
 * https://developer.mozilla.org/En/CSS/Box-sizing
