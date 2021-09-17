@@ -1,1 +1,1 @@
-https://github.com/CSSLint/csslint.wiki.git
+https://github.com/CSSLint/csslint.wiki2.git
