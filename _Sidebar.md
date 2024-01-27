@@ -1,1 +1,0 @@
-https://github.com/CSSLint/csslint.wiki.git
