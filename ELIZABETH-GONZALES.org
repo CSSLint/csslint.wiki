@@ -1,4 +1,14 @@
-CSS Lint uses a build system to make updating code faster and easier. Doing so allows a simple, clean directory and file structure that is easy to navigate and expand upon without needing to reference dozens of JavaScript files in a page. Understanding the build system is key to working with the CSS Lint source code.
+/* inline with margin-left */
+.mybox {
+    display: inline;
+    margin-left: 10px;
+}
+
+/* table and margin */
+.mybox {
+    display: table;
+    margin-bottom: 10px;
+}CSS Lint uses a build system to make updating code faster and easier. Doing so allows a simple, clean directory and file structure that is easy to navigate and expand upon without needing to reference dozens of JavaScript files in a page. Understanding the build system is key to working with the CSS Lint source code.
 
 ## Installing Node.js
 
